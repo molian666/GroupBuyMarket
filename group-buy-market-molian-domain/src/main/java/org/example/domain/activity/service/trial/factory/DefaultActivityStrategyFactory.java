@@ -9,6 +9,8 @@ import org.example.domain.activity.service.trial.node.RootNode;
 import org.example.types.design.framework.tree.StrategyHandler;
 import org.springframework.stereotype.Service;
 
+import java.math.BigDecimal;
+
 /**
  * @author wyh
  */
@@ -32,5 +34,6 @@ public class DefaultActivityStrategyFactory {
     public static class DynamicContext{
         protected GroupBuyActivityDiscountVO groupBuyActivityDiscountVO;
         protected SkuVO skuVO;
+        protected BigDecimal deductionPrice;
     }
 }
