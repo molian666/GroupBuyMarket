@@ -3,7 +3,9 @@
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-2-group_buy_market.sql" value="40dc1237-d535-4e3e-8320-25e64f18468d" />
     <file url="file://$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-5-group_buy_market.sql" value="f7cb9417-c07b-481e-810e-1113cc69a906" />
+    <file url="file://$PROJECT_DIR$/docs/dev-ops/mysql/sql/2-6-group_buy_market.sql" value="f7cb9417-c07b-481e-810e-1113cc69a906" />
     <file url="file://$PROJECT_DIR$/group-buy-market-molian-app/src/main/resources/mybatis/mapper/crowd_tags_mapper.xml" value="f7cb9417-c07b-481e-810e-1113cc69a906" />
-    <file url="file://$PROJECT_DIR$/group-buy-market-molian-app/src/main/resources/mybatis/mapper/group_buy_activity_mapper.xml" value="40dc1237-d535-4e3e-8320-25e64f18468d" />
+    <file url="file://$PROJECT_DIR$/group-buy-market-molian-app/src/main/resources/mybatis/mapper/group_buy_activity_mapper.xml" value="f7cb9417-c07b-481e-810e-1113cc69a906" />
+    <file url="file://$PROJECT_DIR$/group-buy-market-molian-app/src/main/resources/mybatis/mapper/sc_sku_activity_mapper.xml" value="f7cb9417-c07b-481e-810e-1113cc69a906" />
   </component>
 </project>
